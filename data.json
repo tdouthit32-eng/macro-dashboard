@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-07T03:53:59Z",
+  "generated_at": "2026-12-08T07:58:12Z",
   "source": "FRED (api.stlouisfed.org)",
   "series": {
     "T10Y2Y": {
       "value": 0.22,
-      "date": "2026-12-04"
+      "date": "2026-12-07"
     },
     "T10Y3M": {
-      "value": 0.67,
-      "date": "2026-12-04"
+      "value": 0.64,
+      "date": "2026-12-07"
     },
     "T10YIE": {
-      "value": 2.11,
-      "date": "2026-12-04"
+      "value": 2.12,
+      "date": "2026-12-07"
     },
     "T5YIFR": {
-      "value": 2.1,
-      "date": "2026-12-04"
+      "value": 2.13,
+      "date": "2026-12-07"
     },
     "DFII10": {
-      "value": 2.95,
-      "date": "2026-12-03"
+      "value": 2.9,
+      "date": "2026-12-04"
     },
     "BAMLH0A0HYM2": {
-      "value": 3.48,
-      "date": "2026-12-03"
+      "value": 3.55,
+      "date": "2026-12-04"
     },
     "BAMLC0A0CM": {
-      "value": 0.93,
-      "date": "2026-12-03"
+      "value": 0.94,
+      "date": "2026-12-04"
     },
     "M2SL": {
       "value": 23532.8,
@@ -43,8 +43,8 @@
       "date": "2026-12-02"
     },
     "RRPONTSYD": {
-      "value": 0.504,
-      "date": "2026-12-04"
+      "value": 0.686,
+      "date": "2026-12-07"
     },
     "MORTGAGE30US": {
       "value": 7.21,
@@ -63,20 +63,20 @@
       "date": "2026-10-01"
     },
     "SOFR": {
-      "value": 3.93,
-      "date": "2026-12-03"
+      "value": 3.91,
+      "date": "2026-12-04"
     },
     "T5YIE": {
-      "value": 2.12,
-      "date": "2026-12-04"
+      "value": 2.11,
+      "date": "2026-12-07"
     },
     "UMCSENT": {
       "value": 48.0,
       "date": "2026-10-01"
     },
     "DTWEXBGS": {
-      "value": 123.9881,
-      "date": "2026-11-27"
+      "value": 124.5892,
+      "date": "2026-12-04"
     },
     "PCOPPUSDM": {
       "value": 14507.9736363636,
@@ -101,7 +101,7 @@
   },
   "derived": {
     "HY_IG_SPREAD_BP": {
-      "value": 255.0,
+      "value": 261.0,
       "formula": "(BAMLH0A0HYM2 - BAMLC0A0CM) * 100"
     }
   },
