@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-17T02:56:02Z",
+  "generated_at": "2026-12-18T01:52:32Z",
   "source": "FRED (api.stlouisfed.org)",
   "series": {
     "T10Y2Y": {
-      "value": 0.19,
-      "date": "2026-12-16"
+      "value": 0.18,
+      "date": "2026-12-17"
     },
     "T10Y3M": {
-      "value": 0.51,
-      "date": "2026-12-16"
+      "value": 0.59,
+      "date": "2026-12-17"
     },
     "T10YIE": {
-      "value": 2.09,
-      "date": "2026-12-16"
+      "value": 2.13,
+      "date": "2026-12-17"
     },
     "T5YIFR": {
-      "value": 2.11,
-      "date": "2026-12-16"
+      "value": 2.15,
+      "date": "2026-12-17"
     },
     "DFII10": {
-      "value": 2.77,
-      "date": "2026-12-15"
+      "value": 2.81,
+      "date": "2026-12-16"
     },
     "BAMLH0A0HYM2": {
-      "value": 3.91,
-      "date": "2026-12-15"
+      "value": 3.89,
+      "date": "2026-12-16"
     },
     "BAMLC0A0CM": {
       "value": 1.03,
-      "date": "2026-12-15"
+      "date": "2026-12-16"
     },
     "M2SL": {
       "value": 23532.8,
@@ -39,20 +39,20 @@
       "date": "2026-07-01"
     },
     "WRESBAL": {
-      "value": 2992295.0,
-      "date": "2026-12-09"
-    },
-    "RRPONTSYD": {
-      "value": 9.871,
+      "value": 2995713.0,
       "date": "2026-12-16"
     },
+    "RRPONTSYD": {
+      "value": 19.502,
+      "date": "2026-12-17"
+    },
     "MORTGAGE30US": {
-      "value": 7.23,
-      "date": "2026-12-10"
+      "value": 7.15,
+      "date": "2026-12-17"
     },
     "HOUST": {
-      "value": 1309.0,
-      "date": "2026-10-01"
+      "value": 1191.0,
+      "date": "2026-11-01"
     },
     "CSUSHPINSA": {
       "value": 335.754,
@@ -63,12 +63,12 @@
       "date": "2026-11-01"
     },
     "SOFR": {
-      "value": 4.2,
-      "date": "2026-12-15"
+      "value": 4.18,
+      "date": "2026-12-16"
     },
     "T5YIE": {
-      "value": 2.07,
-      "date": "2026-12-16"
+      "value": 2.11,
+      "date": "2026-12-17"
     },
     "UMCSENT": {
       "value": 48.0,
@@ -79,16 +79,16 @@
       "date": "2026-12-11"
     },
     "PCOPPUSDM": {
-      "value": 14507.9736363636,
-      "date": "2026-10-01"
+      "value": 13108.5580952381,
+      "date": "2026-11-01"
     },
     "FYFSGDA188S": {
       "value": -5.7527,
       "date": "2025-01-01"
     },
     "GFDEGDQ188S": {
-      "value": 121.18773,
-      "date": "2026-04-01"
+      "value": 121.52583,
+      "date": "2026-07-01"
     },
     "A091RC1Q027SBEA": {
       "value": 1328.827,
@@ -101,7 +101,7 @@
   },
   "derived": {
     "HY_IG_SPREAD_BP": {
-      "value": 288.0,
+      "value": 286.0,
       "formula": "(BAMLH0A0HYM2 - BAMLC0A0CM) * 100"
     }
   },
